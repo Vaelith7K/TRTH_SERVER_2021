@@ -1,0 +1,12 @@
+F:\TR_SERVER\LocalCommons\bin\Release\LocalCommons.dll
+F:\TR_SERVER\LocalCommons\bin\Release\LocalCommons.pdb
+F:\TR_SERVER\LocalCommons\bin\Release\Crc32.NET.dll
+F:\TR_SERVER\LocalCommons\bin\Release\Crc32.NET.xml
+F:\TR_SERVER\LocalCommons\obj\Release\LocalCommons.csproj.CoreCompileInputs.cache
+F:\TR_SERVER\LocalCommons\obj\Release\LocalCommons.csproj.CopyComplete
+F:\TR_SERVER\LocalCommons\obj\Release\LocalCommons.dll
+F:\TR_SERVER\LocalCommons\obj\Release\LocalCommons.pdb
+F:\TR_SERVER\bin\LocalCommons.dll
+F:\TR_SERVER\bin\LocalCommons.pdb
+F:\TR_SERVER\packages\compile\LocalCommons.dll
+F:\TR_SERVER\packages\compile\LocalCommons.pdb

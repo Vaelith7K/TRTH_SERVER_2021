@@ -1,0 +1,58 @@
+2022-11-07 16:28:09.095 +07:00 [INF] Loading Settings.ini........Done
+2022-11-07 16:28:09.440 +07:00 [INF] Load ServerSetting Count: 464
+2022-11-07 16:28:09.457 +07:00 [INF] Initializing DB........Done
+2022-11-07 16:28:09.710 +07:00 [INF] Starting remoting
+2022-11-07 16:28:09.956 +07:00 [INF] Remoting started; listening on addresses : [akka.tcp://Agent@localhost:63393]
+2022-11-07 16:28:09.957 +07:00 [INF] Remoting now listens on addresses: [akka.tcp://Agent@localhost:63393]
+2022-11-07 16:28:09.964 +07:00 [INF] Load Hash Count: 0
+2022-11-07 16:28:09.971 +07:00 [INF] AgentServer is listening on 127.0.0.1:9153
+2022-11-07 16:28:09.993 +07:00 [INF] Connecting to RoomServer......
+2022-11-07 16:28:09.995 +07:00 [INF] Connecting to LBServer......
+2022-11-07 16:28:10.040 +07:00 [INF] Initialized Scheduler Signaller of type: Quartz.Core.SchedulerSignalerImpl
+2022-11-07 16:28:10.041 +07:00 [INF] Quartz Scheduler v.3.0.7.0 created.
+2022-11-07 16:28:10.043 +07:00 [INF] RAMJobStore initialized.
+2022-11-07 16:28:10.047 +07:00 [INF] Scheduler meta-data: Quartz Scheduler (v3.0.7.0) '7a17ab22-4cf5-4a68-8c00-b37bbe149359' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'Quartz.Core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'Quartz.Simpl.DefaultThreadPool' - with 10 threads.
+  Using job-store 'Quartz.Simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2022-11-07 16:28:10.048 +07:00 [INF] Quartz scheduler '7a17ab22-4cf5-4a68-8c00-b37bbe149359' initialized
+2022-11-07 16:28:10.048 +07:00 [INF] Quartz scheduler version: 3.0.7.0
+2022-11-07 16:28:10.059 +07:00 [INF] Scheduler 7a17ab22-4cf5-4a68-8c00-b37bbe149359_$_NON_CLUSTERED started.
+2022-11-07 16:28:10.411 +07:00 [INF] Start DB OK 0...
+2022-11-07 16:28:10.420 +07:00 [INF] Load RoomKindInfo Count: 148
+2022-11-07 16:28:10.424 +07:00 [INF] Load RoomKindAttr Count: 3
+2022-11-07 16:28:10.425 +07:00 [INF] Load CompetitionEven PlayerNum Done!
+2022-11-07 16:28:10.435 +07:00 [INF] Load MapInfo Count: 568
+2022-11-07 16:28:10.440 +07:00 [INF] Load AssaultModeAttackLimit Done!
+2022-11-07 16:28:10.445 +07:00 [INF] Load SingleChallengeMapInfo Count: 104
+2022-11-07 16:28:10.674 +07:00 [INF] Renewal Shop load OK
+2022-11-07 16:28:10.890 +07:00 [INF] Connected to LBServer.
+2022-11-07 16:28:11.008 +07:00 [INF] Reload Hash Done!
+2022-11-07 16:28:13.654 +07:00 [INF] Load ItemDescNum Count : 57898
+2022-11-07 16:28:13.663 +07:00 [INF] Load FarmItem Count : 1742
+2022-11-07 16:28:13.667 +07:00 [INF] Load ShuItem Count : 145
+2022-11-07 16:28:13.948 +07:00 [INF] Load AlchemistData Done!
+2022-11-07 16:28:14.045 +07:00 [INF] Load ItemSetDesc Count : 1389
+2022-11-07 16:28:14.153 +07:00 [INF] Load PetExpInfo Count: 129
+2022-11-07 16:28:14.164 +07:00 [INF] Load ExchangeSystemInfo Count: 368
+2022-11-07 16:28:14.172 +07:00 [INF] Load ItemTransformInfo Done!
+2022-11-07 16:28:14.191 +07:00 [INF] Load CapsuleMachineInfo Done!
+2022-11-07 16:28:14.194 +07:00 [INF] Load Levels Count: 111
+2022-11-07 16:28:14.201 +07:00 [INF] Load HotTimeInfo Done!
+2022-11-07 16:28:14.211 +07:00 [INF] Load Fishing Info Done!
+2022-11-07 16:28:14.223 +07:00 [INF] Load EventPickBoardInfo Done!
+2022-11-07 16:28:14.311 +07:00 [INF] Load HuMongPickBoardInfo Done!
+2022-11-07 16:28:14.313 +07:00 [INF] Load DiceBoardOpenList Done!
+2022-11-07 16:28:14.322 +07:00 [INF] Load TalesKnightStageReward Done!
+2022-11-07 16:28:14.464 +07:00 [INF] Load QuestMissionInfo Done!
+2022-11-07 16:28:14.465 +07:00 [INF] Load QuestEventInfo Done!
+2022-11-07 16:28:14.465 +07:00 [INF] Load MissionDataInfo Done!
+2022-11-07 16:28:14.468 +07:00 [INF] Load EAnniversaryInffo Done!
+2022-11-07 16:28:14.476 +07:00 [INF] Load ItemCubeInfo : 21
+2022-11-07 16:28:14.978 +07:00 [INF] Connecting to RoomServer......
+2022-11-07 16:28:15.065 +07:00 [INF] Connected to RoomServer My ID:1
+2022-11-07 16:28:15.096 +07:00 [INF] ThankOfferingSystem LoadSchedule:0

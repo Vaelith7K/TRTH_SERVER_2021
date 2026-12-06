@@ -1,0 +1,39 @@
+2022-11-07 16:28:56.848 +07:00 [INF] Loading Settings.ini........Done
+2022-11-07 16:28:57.117 +07:00 [INF] Load ServerSetting Count: 464
+2022-11-07 16:28:57.127 +07:00 [INF] Initializing DB........Done
+2022-11-07 16:28:57.456 +07:00 [INF] Starting remoting
+2022-11-07 16:28:57.835 +07:00 [INF] Remoting started; listening on addresses : [akka.tcp://Room@localhost:9152]
+2022-11-07 16:28:57.837 +07:00 [INF] Remoting now listens on addresses: [akka.tcp://Room@localhost:9152]
+2022-11-07 16:28:57.888 +07:00 [INF] Load RoomKindInfo Count: 148
+2022-11-07 16:28:57.904 +07:00 [INF] Load RoomKindPlayerNum Done!
+2022-11-07 16:28:57.956 +07:00 [INF] Load MapInfo Count: 568
+2022-11-07 16:28:57.999 +07:00 [INF] Load MapRoomKind Count: 47
+2022-11-07 16:28:58.019 +07:00 [INF] Load AssaultModeAttackLimit Done!
+2022-11-07 16:28:58.034 +07:00 [INF] Load RunlympicMapInfo Done!
+2022-11-07 16:28:58.057 +07:00 [INF] Load BonusStageInfo Done!
+2022-11-07 16:28:58.075 +07:00 [INF] Load CapsuleItemMapJoint Count: 35
+2022-11-07 16:28:58.100 +07:00 [INF] Load MapCapsuleItems Count: 111
+2022-11-07 16:28:58.126 +07:00 [INF] Load AssaultModeRewardInfo Count: 39
+2022-11-07 16:28:58.162 +07:00 [INF] Load MapCardRateInfo Count: 191
+2022-11-07 16:29:01.590 +07:00 [INF] Load ItemDescNum Count : 57898
+2022-11-07 16:29:01.622 +07:00 [INF] Load FarmItem Count : 1742
+2022-11-07 16:29:01.641 +07:00 [INF] Load ShuItem Count : 145
+2022-11-07 16:29:01.862 +07:00 [INF] Load AlchemistData Done!
+2022-11-07 16:29:02.014 +07:00 [INF] Load ItemSetDesc Count : 1389
+2022-11-07 16:29:02.175 +07:00 [INF] Load PetExpInfo Count: 129
+2022-11-07 16:29:02.200 +07:00 [INF] Load ExchangeSystemInfo Count: 368
+2022-11-07 16:29:02.259 +07:00 [INF] Load ItemTransformInfo Done!
+2022-11-07 16:29:02.286 +07:00 [INF] Load Levels Count: 111
+2022-11-07 16:29:02.307 +07:00 [INF] Load RunQuizInfo Count: 113
+2022-11-07 16:29:02.351 +07:00 [INF] Load CorunModeResultInfo Count: 38
+2022-11-07 16:29:02.446 +07:00 [INF] Load GameRewardInfo Done!
+2022-11-07 16:29:02.468 +07:00 [INF] Load Hash Count: 0
+2022-11-07 16:29:02.492 +07:00 [INF] Load Subject King Info Done!
+2022-11-07 16:29:02.513 +07:00 [INF] Load Item Racing Data Done!
+2022-11-07 16:29:02.533 +07:00 [INF] Load Typing Run Data Done!
+2022-11-07 16:29:02.574 +07:00 [INF] LoadTowerQuizInfo Done!
+2022-11-07 16:29:02.602 +07:00 [INF] ThankOfferingSystem LoadSchedule:0
+2022-11-07 16:29:02.617 +07:00 [INF] Load IceFlower Count: 3
+2022-11-07 16:29:07.239 +07:00 [INF] 1 AgentServer Connected!
+2022-11-07 16:34:19.699 +07:00 [INF] Connection was reset by the remote peer. Channel [[::ffff:127.0.0.1]:9152->[::ffff:127.0.0.1]:63496](Id=15ad877d)
+2022-11-07 16:34:19.754 +07:00 [INF] Removing receive buffers for [akka.tcp://Room@localhost:9152]->[akka.tcp://Agent@localhost:63495]

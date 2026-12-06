@@ -1,0 +1,13 @@
+2022-11-07 15:24:30.968 +07:00 [ERR] Unhandled exception: ConfigurationException
+'akka.actor.provider' is not a valid type name : 'Akka.Remote.RemoteActorRefProvider, Akka.Remote'
+   at Akka.Actor.Settings..ctor(ActorSystem system, Config config)
+   at Akka.Actor.Internal.ActorSystemImpl..ctor(String name, Config config)
+   at Akka.Actor.ActorSystem.CreateAndStartSystem(String name, Config withFallback)
+   at AgentServer.Form1.Init(Object sender, EventArgs e) in F:\TR_SERVER\AgentServer\AgentServer\Form1.cs:line 230
+   at System.Windows.Forms.Form.OnActivated(EventArgs e)
+   at System.Windows.Forms.Form.set_Active(Boolean value)
+   at System.Windows.Forms.Form.WmActivate(Message& m)
+   at System.Windows.Forms.Form.WndProc(Message& m)
+   at System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   at System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   at System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)

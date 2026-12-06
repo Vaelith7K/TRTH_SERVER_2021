@@ -1,0 +1,17 @@
+2022-11-07 16:28:08.873 +07:00 [INF] Loading Settings.ini........Done
+2022-11-07 16:28:09.305 +07:00 [INF] RelayServer is listening on 127.0.0.1:9155
+2022-11-07 16:28:09.346 +07:00 [INF] Initialized Scheduler Signaller of type: Quartz.Core.SchedulerSignalerImpl
+2022-11-07 16:28:09.382 +07:00 [INF] Quartz Scheduler v.3.0.7.0 created.
+2022-11-07 16:28:09.390 +07:00 [INF] RAMJobStore initialized.
+2022-11-07 16:28:09.394 +07:00 [INF] Scheduler meta-data: Quartz Scheduler (v3.0.7.0) '74073b74-0c96-4ce7-bd39-9a4ba0a18294' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'Quartz.Core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'Quartz.Simpl.DefaultThreadPool' - with 10 threads.
+  Using job-store 'Quartz.Simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2022-11-07 16:28:09.395 +07:00 [INF] Quartz scheduler '74073b74-0c96-4ce7-bd39-9a4ba0a18294' initialized
+2022-11-07 16:28:09.396 +07:00 [INF] Quartz scheduler version: 3.0.7.0
+2022-11-07 16:28:09.406 +07:00 [INF] Scheduler 74073b74-0c96-4ce7-bd39-9a4ba0a18294_$_NON_CLUSTERED started.
+2022-11-07 16:28:09.437 +07:00 [INF] Message [JobCreated] from akka://Relay/user/Quartz to akka://Relay/deadLetters was not delivered. [1] dead letters encountered .This logging can be turned off or adjusted with configuration settings 'akka.log-dead-letters' and 'akka.log-dead-letters-during-shutdown'.

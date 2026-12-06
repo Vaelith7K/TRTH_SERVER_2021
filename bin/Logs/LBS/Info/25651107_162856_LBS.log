@@ -1,0 +1,9 @@
+2022-11-07 16:28:56.216 +07:00 [INF] Loading Settings.ini........Done
+2022-11-07 16:28:56.683 +07:00 [INF] Starting remoting
+2022-11-07 16:28:57.046 +07:00 [INF] Remoting started; listening on addresses : [akka.tcp://LoadBalance@localhost:9600]
+2022-11-07 16:28:57.047 +07:00 [INF] Remoting now listens on addresses: [akka.tcp://LoadBalance@localhost:9600]
+2022-11-07 16:28:57.055 +07:00 [INF] LoadBalanceServer is listening on 127.0.0.1:9500
+2022-11-07 16:28:58.003 +07:00 [INF] 1 AgentServer Connected!
+2022-11-07 16:28:58.265 +07:00 [INF] Reload Hash Count: 0
+2022-11-07 16:34:19.696 +07:00 [INF] Connection was reset by the remote peer. Channel [[::ffff:127.0.0.1]:9600->[::ffff:127.0.0.1]:63497](Id=576edd78)
+2022-11-07 16:34:19.750 +07:00 [INF] Removing receive buffers for [akka.tcp://LoadBalance@localhost:9600]->[akka.tcp://Agent@localhost:63495]
